@@ -28,12 +28,12 @@ The Compliance ID is based on the ZigBee Protocol, Manufacturer Name, SKU, Hardw
 [[https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/Wiki/Images/ComplianceTables.png]]
 # Attach Ledger
 To attach to the ledger to access the contracts, enter into a command line shell:
-*** VeriteemAttach.py -z**
+* **VeriteemAttach.py -z**
 
 This python program attaches to the Veriteem fabric and makes the javascript based tools to interface with the contracts available to a command line session with geth.  Geth is the blockchain command line tool that hosts a javascript VM for interacting with the blockchain that hosts the contracts that make up the ZigBee Certification ledger.
 
 After entering the VeriteemAttach.py -z command, you can load the ZigBee Certification Ledger contracts into your geth session by entering:
-*** loadScript("LoadZigBee.js")**
+* **loadScript("LoadZigBee.js")**
 
 The following sections provide examples of accessing the contracts.
 
