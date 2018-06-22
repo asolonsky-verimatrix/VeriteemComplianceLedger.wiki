@@ -63,6 +63,8 @@ The family tree contains the following levels and associated records:<br>
 | Cert, Mfg Name, SKU, HW Version, FW Version | All compliance records associated with the Compliance ID String |
 
 ### Example
+Here is an example of querying the ledger for cert info in a product family.
+
 ```
 VeriteemAttach.py -z
 loadScript("LoadZigBee.js")
@@ -108,7 +110,10 @@ The Read function provides compliance record for a ComplianceID.  See the overvi
 | bool | Valid | True if the compliance Admin has approved the record |
 
 ### Example
+Reading the compliance record:
+
 ```
+VeriteemAttach.py -z
 ZigBee.Read("0xb479fb1560298818a81d3091d8d1579605897a9e")
 ["0x6270d0914e22fa7f8fb48942b8b3c663f412b2e8", "0xb479fb1560298818a81d3091d8d1579605897a9e", "2/1/18", "{\"SKU\": \"1811682\", \"ParentFunctionalCategories\": [\"Energy Efficiency\"], \"Company\": \"Somfy\", \"CertificateID\": \"ZIG18011ZB330059-24\", \"ProductLinkURL\": \"\", \"FunctionalSubCategories\": [\"Thermometer\", \"Temperature Sensor (Home)\", \"Simple Sensor\", \"Sensor\", \"Energy Efficiency\"], \"ProductRevisionVersion\": \"1\", \"ProductName\": \"Zigbee Temperature & Humidity Sensor\", \"ApplicationTypeVersion\": \"1\", \"CompliantPlatformType\": \"\", \"ApplicationType\": \"ZigBee 3.0\", \"CurrentStatus\": \"Approved\", \"ProductLongDescription\": \"Monitor the temperature & humidity levels in the rooms of your house, display the measurements in TaHoma Bee system and bring you a maximum of comfort.<br />Can be activated to start several scenarios (lighting, blinds up or down, etc.)\", \"ProductType\": \"End Product\", \"ProductShortDescription\": \"Monitor the temperature & humidity levels in the rooms of your house, display the measurements in TaHoma Bee system and bring you a maximum of comfort.\", \"TechnicalSubCategories\": [\"Temperature Sensor (Home)\"], \"TechnicalCategory\": \"ZigBee 3.0\", \"FirmwareVersion\": \"0x01\", \"HardwareVersion\": \"0x01\", \"CertifiedDate\": \"2/1/18\"}", true, "0x0000000000000000000000000000000000000000"]
 ```
@@ -131,6 +136,7 @@ This function will return the valid bit for the compliance record.  This functio
 
 ### Example
 ```
+VeriteemAttach.py -z
 ZigBee.Valid("0xb479fb1560298818a81d3091d8d1579605897a9e")
 `true`
 ```
@@ -159,6 +165,7 @@ The Read function provides the manufacturer ID, JSON model data, and number of s
 
 ### Example
 ```
+VeriteemAttach.py -z
 ModelInfo.Read("0xb479fb1560298818a81d3091d8d1579605897a9e");
 ["{\"HwVer\": \"0x01\", \"Name\": \"Somfy\", \"Model\": \"1811682\", \"MfgCert\": \"\", \"ModelId\": \"0xB479fb1560298818A81D3091d8d1579605897a9E\", \"CompanyURI\": \"\"}", 0]
 ```
@@ -182,6 +189,7 @@ The ReadComponent function allows the user to read each address of components co
 
 ### Example
 ```
+VeriteemAttach.py -z
 ModelInfo.ReadComponent("0xb479fb1560298818a81d3091d8d1579605897a9e",0)
 "0x"
 ```
@@ -231,6 +239,7 @@ This function reads a specific version of the security record.  The user should 
 
 ### Example
 ```
+VeriteemAttach.py -z
 DeviceSecurity.Read("0xB479fb1560298818A81D3091d8d1579605897a9E",0)
 This will return an error if there are no Firmware updates posted by Mfg.
 ```
