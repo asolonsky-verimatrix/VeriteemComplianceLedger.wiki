@@ -18,6 +18,8 @@ Table of contents
 
 
 # Overview
+The veriteemcomplianceledger application is targeted for users of the ZigBee Certification Compliance Ledger, which is run on the Veriteem Distributed Ledger Technology (DLT) fabric.  These tools provide interfaces to the data hosted on the DLT, so that you can query the data from the ledger and/or manage content.  
+
 A ZigBee user is typically a network or ecosystem operator who is reading the Compliance Ledger to deploy and maintain ZigBee networks.  A device enters the network through a gateway.  The gateway reads the device supplied attributes to build a Compliance ID, which is then used to read the ZigBee Compliance records.  The ZigBee Compliance records contain the Model ID, which is then used to read the manufacturer supplied data.
 
 The Compliance ID is based on the ZigBee Protocol, Manufacturer Name, SKU, Hardware Version, and Firmware version.  This information is combined into a JSON string, and hashed with KECCAK-256.  The ZigBee Compliance contract also provides a family tree, in which portions of the Compliance ID String may be removed to determine associated records (such as newer firmware versions).
@@ -37,6 +39,7 @@ The entry point into the Compliance Ledger is the Compliance ID, which is based 
 | Firmware Version | OTA Upgrade (0x0019), CurrentFileVersion (0x0002) |
 
 ###  Example <br>
+Here is an example of accessing the ledger from a command line shell.
 
 ```
 VeriteemAttach.py -z
