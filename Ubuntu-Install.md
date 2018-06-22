@@ -22,9 +22,9 @@ Using the "su" option requires that your account has administrator privileges, o
 
 # Contracts available in the Veriteem Compliance Ledger
 The contracts available in the veriteemcomplianceledger package are as follows:
-*** ZigBeeCompliance**
-*** ModelInfo**
-*** DeviceSecurity**
+* ZigBeeCompliance
+* ModelInfo
+* DeviceSecurity
 
 To access the contracts, run the following 
 *** VeriteemAttach.py -z**
