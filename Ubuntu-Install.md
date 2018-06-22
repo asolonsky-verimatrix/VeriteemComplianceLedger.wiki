@@ -27,8 +27,8 @@ The contracts available in the veriteemcomplianceledger package are as follows:
 * DeviceSecurity
 
 To access the contracts, run the following 
-*** VeriteemAttach.py -z**
-*** loadScript("LoadZigBee.js")**
+**VeriteemAttach.py -z**
+**loadScript("LoadZigBee.js")**
 
 This loads the contracts into the ethereum geth client, and you can work with the compliance records hosted
 on the distributed ledger technology
