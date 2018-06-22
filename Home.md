@@ -3,7 +3,6 @@ Table of contents
 
 <!--ts-->
    * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#overview)
-   * [Veriteem Access Control](https://github.com/VerimatrixGen1/Veriteem/wiki#access-control)
    * [Installation](#usage)
       * [Ubuntu](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Ubuntu-Install)
       * [MacOS](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MacOS-Install)
@@ -22,6 +21,8 @@ The Veriteem Compliance Ledger provides application specific access to Distribut
 The Veriteem Compliance Ledger framework is used to provide device information from manufacturers and compliance organizations to network and ecosystem operators.  The information includes compliance status, firmware update links, operating instructions, and expected network behavior.  This information is provided in a machine readable interface for use by onboarding/installer tools, gateways, and backend systems.
 
 The access control to the ledger is managed within the Veriteem Distributed Ledger Technology.  Please refer to the Veriteem Access Control section for more information about how this is managed for the ledger applications that make up the Veriteem Compliance Ledger.
+
+https://github.com/VerimatrixGen1/Veriteem/wiki#access-control
 
 [[https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/Wiki/Images/UseCases.png]]
 
