@@ -19,7 +19,7 @@ Table of contents
 
 
 # Overview
-The veriteemcomplianceledger application is targeted for users of the ZigBee Certification Compliance Ledger, which is run on the Veriteem Distributed Ledger Technology (DLT) fabric.  These tools provide interfaces to the data hosted on the DLT, so that you can query the data from the ledger and/or manage content.  
+The ZigBee ledger application is targeted for users of the ZigBee Certification Compliance Ledger, which is run on the Veriteem Distributed Ledger Technology (DLT) fabric.  These tools provide interfaces to the data hosted on the DLT, so that you can query the data from the ledger and/or manage content.  
 
 A ZigBee user is typically a network or ecosystem operator who is reading the Compliance Ledger to deploy and maintain ZigBee networks.  A device enters the network through a gateway.  The gateway reads the device supplied attributes to build a Compliance ID, which is then used to read the ZigBee Compliance records.  The ZigBee Compliance records contain the Model ID, which is then used to read the manufacturer supplied data.
 
