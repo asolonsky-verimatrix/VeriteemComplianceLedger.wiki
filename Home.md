@@ -2,12 +2,12 @@ Table of contents
 =================
 
 <!--ts-->
-   * [Overview](https://github.com/VerimatrixGen1/Veriteem/wiki#overview)
+   * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#overview)
    * [Access Control](https://github.com/VerimatrixGen1/Veriteem/wiki#access-control)
    * [Installation](#usage)
       * [Ubuntu](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Ubuntu-Install)
-      * [MacOS](https://github.com/VerimatrixGen1/Veriteem/wiki/MacOS-Install)
-      * [Windows](https://github.com/VerimatrixGen1/Veriteem/wiki/Windows-Install)
+      * [MacOS](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MacOS-Install)
+      * [Windows](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Windows-Install)
    * [User Interface](#usage)
       * [ZigBee User](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User)
       * [Device Manufacturer](#local-files)
@@ -21,7 +21,7 @@ The Compliance Ledger is an Ethereum Fork which provides a publicly readable led
 
 The Compliance Ledger is used to provide device information from manufacturers and compliance organizations to network and ecosystem operators.  The information includes compliance status, firmware update links, operating instructions, and expected network behavior.  This information is provided in a machine readable interface for use by onboarding/installer tools, gateways, and backend systems.
 
-[[https://github.com/VerimatrixGen1/ComplianceLedger/blob/master/Wiki/Images/UseCases.png]]
+[[https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/Wiki/Images/UseCases.png]]
 
 # Access Control
 ## Private/Public Ethereum
