@@ -2,7 +2,7 @@ Table of contents
 =================
 
 <!--ts-->
-   * [Installation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Installation)
+   * [Installation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#installation)
    * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Overview)
    * [System Contracts](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
    * * [ZigBee Device Compliance](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Device-Compliance)
