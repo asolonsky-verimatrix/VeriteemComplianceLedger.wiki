@@ -2,17 +2,14 @@ Table of contents
 =================
 
 <!--ts-->
-   * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#overview)
-   * [Installation](#usage)
-      * [Ubuntu](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Ubuntu-Install)
-      * [MacOS](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MacOS-Install)
-      * [Windows](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Windows-Install)
-   * [User Interface](#usage)
-      * [ZigBee User](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User)
-      * [Device Manufacturer](#local-files)
-      * [Compliance Organization](#remote-files)
-      * [Ledger Guardian](https://github.com/VerimatrixGen1/Veriteem/wiki/Ledger-Guardian)
-<!--te-->
+   * [Installation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Installation)
+   * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Overview)
+   * [System Contracts](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+   ** [ZigBee Device Compliance](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+   ** [Model Info](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+   ** [Device Security](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+   ** [MetaData](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+  <!--te-->
 
 # Installation
 Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Currently, only Linux Ubuntu 16.04LTS is supported.  However, the Veriteem is deployed and accessed with Python3, and thus Windows and MacOS may be supported in the near future.
