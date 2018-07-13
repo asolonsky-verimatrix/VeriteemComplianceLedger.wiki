@@ -9,6 +9,7 @@ Table of contents
    * * [Model Info](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info)
    * * [Device Security](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security)
    * * [MetaData](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData)
+   * [File Description](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/File-Description)
   <!--te-->
 
 # Installation
