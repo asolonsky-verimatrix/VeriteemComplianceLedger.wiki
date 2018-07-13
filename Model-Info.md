@@ -1,5 +1,5 @@
 # Table of Contents
-## [Contract Overview](https://github.com/VeriteemComplianceLedger/wiki/Model-Info#contract-overview-1)<br>
+## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info#contract-overview-1)<br>
 ## Interfaces
 [Manufacturer Interface](https://github.com/VeriteemComplianceLedger/wiki/Model-Info/Manufacturer-Interface)<br>
 [User Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info/User-Interface)<br>
