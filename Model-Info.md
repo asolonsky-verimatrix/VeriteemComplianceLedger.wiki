@@ -1,8 +1,5 @@
 # Table of Contents
 ## [Contract Overview](https://github.com/VeriteemComplianceLedger/wiki/Model-Info#contract-overview-1)<br>
-## Build Instructions
-[Build and Test](https://github.com/VeriteemComplianceLedger/wiki/Model-Info/Build-and-Test)<br>
-[User Install Contract](https://github.com/VeriteemComplianceLedger/wiki/Model-Info/User-Install-Contract)<br>
 ## Interfaces
 [Manufacturer Interface](https://github.com/VeriteemComplianceLedger/wiki/Model-Info/Manufacturer-Interface)<br>
 [User Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info/User-Interface)<br>
