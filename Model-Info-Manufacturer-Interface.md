@@ -2,12 +2,12 @@ The manufacturer interface performs three primary functions: Administration mana
 
 ## API List
 ### Model Management
-[Write](https://github.com/VerimatrixGen1/DeviceInfo/wiki/Manufacturer-Interface#write)<br>
-[WriteComponent](https://github.com/VerimatrixGen1/DeviceInfo/wiki/Manufacturer-Interface#writecomponent)<br>
-[DeleteComponent](https://github.com/VerimatrixGen1/DeviceInfo/wiki/Manufacturer-Interface#deletecomponent)<br>
+[Write](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface#write)<br>
+[WriteComponent](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface#writecomponent)<br>
+[DeleteComponent](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface#deletecomponent)<br>
 ### Administrator Management
-[WriteAdmin](https://github.com/VerimatrixGen1/DeviceInfo/wiki/Manufacturer-Interface#writeadmin)<br>
-[ReadAdminList](https://github.com/VerimatrixGen1/DeviceInfo/wiki/Manufacturer-Interface#readadminlist)<br>
+[WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface#writeadmin)<br>
+[ReadAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface#readadminlist)<br>
 
 
 ***
@@ -34,7 +34,7 @@ In order to delete a device, all components must be deleted (DeleteComponent), a
 ### Example
 `var JsonData = '{"Mfg":"MfgA","Model":"ModelB","HwVer":"Hw1","FwVer":"Fw2"}';`<br>
 `var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`DeviceInfo.Write(ModelId, JsonData, {from:ContractOwner,gas:470000});`<br>
+`ModelInfo.Write(ModelId, JsonData, {from:ContractOwner,gas:470000});`<br>
 
 
 ## WriteComponent
@@ -56,7 +56,7 @@ This function adds a component to a ModelId. Only those listed in the AdminList 
 ### Example
 `var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
 `var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`DeviceInfo.WriteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
+`ModelInfo.WriteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
 
 ## DeleteComponent
 This function deletes a component to a ModelId. Only those listed in the AdminList are allowed to perform this operation, which is controlled with the WriteAdmin function as described in the Administration management APIs.
@@ -77,7 +77,7 @@ This function deletes a component to a ModelId. Only those listed in the AdminLi
 ### Example
 `var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
 `var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`DeviceInfo.DeleteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
+`ModelInfo.DeleteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
 
 # Administrator Management
 ## WriteAdmin
@@ -104,7 +104,7 @@ Currently, the maximum number of administrators per ModelId is 5.
 `var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
 `var Index = 0;`<br>
 `var AdminId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`DeviceInfo.WriteAdmin(ModelId, Index, AdminId, {AdminId,gas:470000});`<br>
+`ModelInfo.WriteAdmin(ModelId, Index, AdminId, {AdminId,gas:470000});`<br>
 
 ## ReadAdminList
 This function returns the entire AdminList.
@@ -125,7 +125,7 @@ Currently, the maximum number of administrators per ModelId is 5.
 
 ### Example
 `var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`DeviceInfo.ReadAdminList(ModelId, {AdminId,gas:470000});`<br>
+`ModelInfo.ReadAdminList(ModelId, {AdminId,gas:470000});`<br>
 `0x2ce23c3c4692079c1eba9ffce2b7175fa43d106e,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000`<br>
 
 
