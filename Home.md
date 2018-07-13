@@ -14,6 +14,16 @@ Table of contents
       * [Ledger Guardian](https://github.com/VerimatrixGen1/Veriteem/wiki/Ledger-Guardian)
 <!--te-->
 
+# Installation
+Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Currently, only Linux Ubuntu 16.04LTS is supported.  However, the Veriteem is deployed and accessed with Python3, and thus Windows and MacOS may be supported in the near future.
+
+Installing Veriteem Compliance Ledger is a two step process:
+* pip3 install veriteemcomplianceledger
+* VeriteemConfig.py
+
+The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
+* VeriteemCL.py
+
 
 # Overview
 The Veriteem Compliance Ledger provides application specific access to Distributed Ledgers running over the Veriteem Distributed Ledger Technology fabric.  Veriteem in turn is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access with Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.
