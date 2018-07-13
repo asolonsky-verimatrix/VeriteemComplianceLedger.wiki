@@ -4,10 +4,9 @@
 [Manufacturer Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Manufacturer-Interface)<br>
 [User Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-User-Interface)<br>
 ## Architecture Documents
-[Data Objects](https://github.com/VeriteemComplianceLedger/wiki/Model-Info-Data-Objects)<br>
-[Mediation](https://github.com/VeriteemComplianceLedger/wiki/Model-Info-Mediation)<br>
-[Use Case Examples](https://github.com/VeriteemComplianceLedger/wiki/Model-Info-Use-Case-Examples)<br>
-[File Descriptions](https://github.com/VeriteemComplianceLedger/wiki/Model-Info-File-Descriptions)<br>
+[Data Objects](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Data-Objects)<br>
+[Mediation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Mediation)<br>
+[Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info-Use-Case-Examples)<br>
 
 
 ***
