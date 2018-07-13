@@ -5,10 +5,10 @@ Table of contents
    * [Installation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Installation)
    * [Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#Overview)
    * [System Contracts](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
-   * * [ZigBee Device Compliance](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
-   * * [Model Info](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
-   * * [Device Security](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
-   * * [MetaData](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#System-Contracts)
+   * * [ZigBee Device Compliance](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Device-Compliance)
+   * * [Model Info](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Model-Info)
+   * * [Device Security](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security)
+   * * [MetaData](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData)
   <!--te-->
 
 # Installation
