@@ -11,4 +11,10 @@
 [Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Use-Case-Examples)<br>
 
 # Overview
-The ZigBee Device Compliance contract contains a Family Tree, which is passed a Family String (data provided by a device), and returns a Compliance ID.  The Compliance ID may then be used to read the Compliance table to determine the current compliance state for a device.  The Compliance table also contains a ModelID, which may be used to access manufacturer provided tables.
+The ZigBee Device Compliance contract maintains two tables: Family Tree, and Compliance Records. The Family Tree is passed a family string, and returns sub-family links or a compliance ID. A fully specified family string shall have the following format: ZNMHF = *** TBD ***
+
+A partial family string my omit ending portions of the family string, such as: ZNMH = *** TBD *** ZNM = *** TBD ***
+
+Whenever a fully specified family string is passed to the Family Tree, then the Compliance Record shall be returned. However, a partial family string will return the sub-family links. A partial family string is useful when a user needs to determine if there are other certified firmware versions or hardware versions for a device trying to enter the network.
+
+Once the Family String has been converted to a ComplainceID, then the ZigBee Compliance tables may be read. The tables contain the compliance information about the device, along with the ModelID which is used to access the manufacturer tables.
