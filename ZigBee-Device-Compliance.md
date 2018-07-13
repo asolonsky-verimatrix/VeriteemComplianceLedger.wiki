@@ -11,3 +11,4 @@
 [Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Use-Case-Examples)<br>
 
 # Overview
+The ZigBee Device Compliance contract contains a Family Tree, which is passed a Family String (data provided by a device), and returns a Compliance ID.  The Compliance ID may then be used to read the Compliance table to determine the current compliance state for a device.  The Compliance table also contains a ModelID, which may be used to access manufacturer provided tables.
