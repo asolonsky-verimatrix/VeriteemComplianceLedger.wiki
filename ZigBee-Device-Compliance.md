@@ -9,6 +9,5 @@
 [Family Tree](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Family-Tree)<br>
 [Mediation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Mediation)<br>
 [Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Use-Case-Examples)<br>
-[File Descriptions](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-File-Descriptions)<br>
 
 # Overview
