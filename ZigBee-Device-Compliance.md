@@ -1,5 +1,5 @@
 # Table of Contents
-## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki#contract-overview-1)<br>
+## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Device-Compliance#overview)<br>
 ## Interfaces
 [Admin Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Admin-Interface)<br>
 [Tester Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Tester-Interface)<br>
