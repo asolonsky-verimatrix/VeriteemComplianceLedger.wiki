@@ -1,4 +1,5 @@
-## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security#contract-overview-1)<br>## Interfaces
+## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security#contract-overview-1)<br>
+## Interfaces
 [Manufacturer Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface)<br>
 [User Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-User-Interface)<br>
 ## Architecture Documents
