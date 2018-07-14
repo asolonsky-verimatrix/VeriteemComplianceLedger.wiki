@@ -22,7 +22,7 @@ Installing Veriteem Compliance Ledger is a two step process:
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
 * VeriteemCL.py
 
-Detailed installation and troubleshooting guides may be found [here] (https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Detailed-Installation-and-Troubleshooting)
+Detailed installation and troubleshooting guides may be found [here](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Detailed-Installation-and-Troubleshooting)
 
 # Overview
 The Veriteem Compliance Ledger provides application specific access to Distributed Ledgers running over the Veriteem Distributed Ledger Technology (DLT).  Veriteem  ***TBD add link*** in turn is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access with Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.
