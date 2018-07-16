@@ -1,4 +1,4 @@
-# ***** This smart contract is a Proof of Concept developed by Verimatrix using the publicly available ZigBee Compliance Data.  However, the accuracy of the compliance records are not Guaranteed.  *****
+# ***** This smart contract is a Proof of Concept developed by Verimatrix using the publicly available ZigBee Compliance Data.<br>The accuracy of the compliance records are not Guaranteed.  *****
 
 # Table of Contents
 ## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Device-Compliance#overview)<br>
