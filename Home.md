@@ -16,11 +16,41 @@ Table of contents
 Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Currently, only Linux Ubuntu 16.04LTS is supported.  However, the Veriteem is deployed and accessed with Python3, and thus Windows and MacOS may be supported in the near future.
 
 Installing Veriteem Compliance Ledger is a two step process:
-* pip3 install veriteemcomplianceledger
-* VeriteemConfig.py
+* `pip3 install veriteemcomplianceledger`
+* `VeriteemConfig.py`
 
+# Operation
+## Command line interface
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
-* VeriteemCL.py
+* `VeriteemCL.py`
+
+VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email bree@verimatrix.com for access information.
+
+## Stopping Node
+Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
+* `VeriteemConfig.py -s`
+
+## Restart Node
+The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
+* `VeriteemConfig.py -r`
+
+# Validation
+Once a Veriteem Compliance Ledger node has been installed, the user should perform the following basic checks that their node is connected to the ledger, and is in sync with the network.
+
+## Verify BlockNumber
+* `www.TBD****`
+* Click TBD
+* Note network Block Number
+* `VeriteemCL.py`
+* `eth.blockNumber`
+**  Verify the local block number equal to the current network block number.
+
+## Verify ZigBee Contract
+* `ZNMHF = '{"Cert":"ZigBee3","Name":"Acme","Model":"Boomerang","HwVer":"1.0","FwVer":"1.0"}'`
+* `ZigBee.ReadFamily(ZNMHF)`
+** `["0x425fd133b04814563267cec46e360ef33a106f28", true, 0, "0x425fd133b04814563267cec46e360ef33a106f28"]`
+* `ZigBee.Read(ZigBee.CalcComplianceId(ZNMHF))`
+** `["0xca2a2c28e971321d196fe1ff187afce136f0dc73", "0xa8f77fc608378ed9961d71ac34fe23279a7c21e1", "0/0/0", "{\"Name\":\"Acme\",\"Model\":\"Boomerang\",\"HwVer\":\"1.0\",\"FwVer\":\"1.0\",\"Sku\":\"1111\",\"ApplicationType\":\"ZigBee 3.0\",\"ApplicationTypeVer\":\"1.0\",\"TechCategory\":\"ZigBee 3.0\",\"TechSubCategories\":[\"Temperature Sensor (Home)\"],\"ParentFuncCategories\":[\"Energy Efficiency\"],\"FuncSubCategories\":[\"Thermometer\",\"Temperature Sensor (Home)\",\"Simple Sensor\",\"Sensor\",\"Energy Efficiency\"],\"CertId\":\"ZIG1111\",\"CertDate\":\"1/1/2018\"}", true, "0x0000000000000000000000000000000000000000"]`
 
 Detailed installation and troubleshooting guides may be found [here](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Detailed-Installation-and-Troubleshooting)
 
