@@ -17,22 +17,22 @@ Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Cur
 
 Installing Veriteem Compliance Ledger is a two step process:
 * `pip3 install veriteemcomplianceledger`
-* `VeriteemConfig.py`
+* `$HOME/.local/bin/VeriteemConfig.py` 
 
 # Operation
 ## Command line interface
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
-* `VeriteemCL.py`
+* `$HOME/.local/bin/VeriteemCL.py`
 
 VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email bree@verimatrix.com for access information.
 
 ## Stopping Node
 Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
-* `VeriteemConfig.py -s`
+* `$HOME/.local/bin/VeriteemConfig.py -s`
 
 ## Restart Node
 The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
-* `VeriteemConfig.py -r`
+* `$HOME/.local/bin/VeriteemConfig.py -r`
 
 # Validation
 Once a Veriteem Compliance Ledger node has been installed, the user should perform the following basic checks that their node is connected to the ledger, and is in sync with the network.
