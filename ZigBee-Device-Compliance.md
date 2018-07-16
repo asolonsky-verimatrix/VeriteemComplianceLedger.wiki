@@ -1,4 +1,6 @@
 # Table of Contents
+`** This contract is a Proof of Concept using the publicly available ZigBee Compliance Data.  However, the accuracy of the compliance records are not Guaranteed.  **`
+
 ## [Contract Overview](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Device-Compliance#overview)<br>
 ## Interfaces
 [Admin Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Admin-Interface)<br>
