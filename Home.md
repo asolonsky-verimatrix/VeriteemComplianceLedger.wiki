@@ -23,7 +23,7 @@ Installing Veriteem Compliance Ledger is a two step process:
 ## Command line interface
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
 * `$HOME/.local/bin/VeriteemCL.py`
-
+Note: the first time this command is run it will install additional programs and configure your private data.
 VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email bree@verimatrix.com for access information.
 
 ## Stopping Node
