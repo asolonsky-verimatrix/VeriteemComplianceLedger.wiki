@@ -43,7 +43,9 @@ Once a Veriteem Compliance Ledger node has been installed, the user should perfo
 * Note network Block Number
 * `VeriteemCL.py`
 * `eth.blockNumber`
-**  Verify the local block number equal to the current network block number.
+* *  Verify the local block number equal to the current network block number.
+* `admin.peers.length`
+* * The return value must be greater than 0
 
 ## Verify ZigBee Contract
 * `ZNMHF = '{"Cert":"ZigBee3","Name":"Acme","Model":"Boomerang","HwVer":"1.0","FwVer":"1.0"}'`
