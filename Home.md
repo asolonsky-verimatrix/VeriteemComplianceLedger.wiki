@@ -34,7 +34,9 @@ VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSe
 
 ## Stopping Node
 Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
-* `$HOME/.local/bin/VeriteemConfig.py -s`
+```
+VeriteemConfig.py -s
+```
 
 ## Restart Node
 The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
