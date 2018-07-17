@@ -16,15 +16,19 @@ Table of contents
 Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Currently, only Linux Ubuntu 16.04LTS is supported.  However, the Veriteem is deployed and accessed with Python3, and thus Windows and MacOS may be supported in the near future.
 
 Installing Veriteem Compliance Ledger is a two step process:
-* `pip3 install veriteemcomplianceledger`
-* `$HOME/.local/bin/VeriteemConfig.py` 
+```
+pip3 install veriteemcomplianceledger
+VeriteemConfig.py
+```
 
 The first time VeriteemConfig is run it will install additional programs and configure your private data.
 
 # Operation
 ## Command line interface
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
-* `$HOME/.local/bin/VeriteemCL.py`
+```
+VeriteemCL.py
+```
 
 VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email veriteemguardian010@gmail.com for access information.
 
@@ -34,20 +38,28 @@ Veriteem runs in the background, and thus exiting the command line interface wil
 
 ## Restart Node
 The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
-* `$HOME/.local/bin/VeriteemConfig.py -r`
+```
+VeriteemConfig.py -r
+```
 
 # Validation
 Once a Veriteem Compliance Ledger node has been installed, the user should perform the following basic checks that their node is connected to the ledger, and is in sync with the network.
 
 ## Verify BlockNumber
-* `www.TBD****`
-* Click TBD
-* Note network Block Number
-* `VeriteemCL.py`
-* `eth.blockNumber`
-* *  Verify the local block number equal to the current network block number.
-* `admin.peers.length`
-* * The return value must be greater than 0
+* Retreive Block Number from [Veriteem Dashboard](http://www.veriteem.complianceblockchain.org/Veriteem/Dashboard)
+* Launch Veriteem Compliance Ledger command line interface
+```
+VeriteemCL.py
+```
+* Verify Block Number is equal to the current network block number.
+```
+eth.blockNumber
+```
+* Verify there is at least 1 peer
+```
+admin.peers.length
+```
+
 
 ## Verify ZigBee Contract
 * `ZNMHF = '{"Cert":"ZigBee3","Name":"Acme","Model":"Boomerang","HwVer":"1.0","FwVer":"1.0"}'`
