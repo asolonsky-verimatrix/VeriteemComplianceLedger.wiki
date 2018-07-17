@@ -62,7 +62,7 @@ eth.blockNumber
 admin.peers.length
 ```
 
-If the block number and peer length does not met the expected values, then the node is not fully connected to the Veriteem Network.  Click here for a [Veriteem Troubleshooting guide.] (https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
+If the block number and peer length does not met the expected values, then the node is not fully connected to the Veriteem Network.  Click here for a [Veriteem Troubleshooting guide](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
 
 ## Verify ZigBee Contract
 * Launch Veriteem Compliance Ledger command line interface
