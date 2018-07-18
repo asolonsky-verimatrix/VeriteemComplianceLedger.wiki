@@ -24,32 +24,11 @@ VeriteemConfig.py
 
 The first time VeriteemConfig is run it will install additional programs and configure your private data.
 
-# Operation
-## Command line interface
-The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
-```
-VeriteemCL.py
-```
-
-VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email veriteemguardian010@gmail.com for access information.
-
-## Stopping Node
-Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
-```
-VeriteemConfig.py -s
-```
-
-## Restart Node
-The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
-```
-VeriteemConfig.py -r
-```
-
 # Validation
 Once a Veriteem Compliance Ledger node has been installed, the user should perform the following basic checks that their node is connected to the ledger, and is in sync with the network.
 
 ## Verify BlockNumber
-* Retreive Block Number from [Veriteem Dashboard](http://www.veriteem.complianceblockchain.org/Veriteem/Dashboard)
+* Retreive Block Number from [Veriteem Dashboard](http://www.veriteem.complianceblockchain.org/Veriteem/Dashboard/NetworkMap)
 * Launch Veriteem Compliance Ledger command line interface
 ```
 VeriteemCL.py
@@ -92,6 +71,27 @@ ZigBee.Read(ZigBee.CalcComplianceId(ZNMHF))
 ```
 
 If the compliance ledger validation fails, verify the Veriteem operation, and then look [here](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Detailed-Installation-and-Troubleshooting) for a Compliance Ledger Troubleshooting guide.
+
+# Operation
+## Command line interface
+The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
+```
+VeriteemCL.py
+```
+
+VeriteemCL.py will load the contract interfaces for: ZigBee, ModelInfo, DeviceSecurity, and MetaData.  The default access rights for an account is Public Reader.  In order to submit transactions, the Compliance Ledger Guardian needs to add the user's account to their Contributor's list.  Email veriteemguardian010@gmail.com for access information.
+
+## Stopping Node
+Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
+```
+VeriteemConfig.py -s
+```
+
+## Restart Node
+The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
+```
+VeriteemConfig.py -r
+```
 
 # Overview
 The Veriteem Compliance Ledger provides application specific access to Distributed Ledgers running over the Veriteem Distributed Ledger Technology (DLT).  Veriteem  ***TBD add link*** in turn is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access with Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.
