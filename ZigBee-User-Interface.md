@@ -120,4 +120,25 @@ ZigBee.ReadSubFamilyIndex(ZNM,0)
 ["0x3b576483633568dd9552e9a60d90ca138a22bc92", "{\"Cert\":\"ZIGBEE\",\"Name\":\"NORTEK,\",\"Sku\":\"F-ADT-WTR-1\",\"HwVer\":\"0X04\"}", "0x0000000000000000000000000000000000000000"]
 ```
 
+## CalcComplianceID
+Calculate the ComplianceID for the given string.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| string | FamilyString | FamilyString|
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | ComplianceID | Hash of FamilyString |
+
+### Example
+```
+ZigBee.CalcComplianceId(ZNMHF)
+"0x469a89bc4c962c6f686a8c8cd73b10489e3185cd"
+```
+
 
