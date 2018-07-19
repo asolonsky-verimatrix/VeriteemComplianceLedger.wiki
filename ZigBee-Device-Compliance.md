@@ -14,28 +14,30 @@
 
 # Overview
 The ZigBee Device Compliance contract maintains two tables: Family Tree, and Compliance Records. The Family Tree is passed a family string, and returns sub-family links or a compliance ID. A fully specified family string shall have the following format:<br>
+```
 ZNMHF = {"Cert":"ZIGBEE","Name":"COMPANY","Sku":"SKU#","HwVer":"0X01","FwVer":"0X00000001"}
-* "Cert"
-* * All certification types shall resolve to ZIGBEE for the family tree.  The full compliance record contains the detailed certification type.
-* "Name"
-* * Company name is trimmed to the first word of the Company Name
-* * Uppercase
-* * No special characters
-* * Basic Cluster (0x0000), ManufacturerName (0x004) 
-* Sku
-* * Uppercase
-* * No special characters
-* * Basic Cluster (0x0000), ModelIdentifier (0x0005)
-* HwVer
-* * 8 bits
-* * Hex
-* * Uppercase, including the 'X'
-* * Basic Cluster (0x0000), HWVersion (0x0003)
-* FwVer
-* * 32 bits
-* * Hex
-* * Uppercase, including the 'X'
-* * OTA Upgrade (0x0019), CurrentFileVersion (0x0002) 
+```
+## "Cert"
+* All certification types shall resolve to ZIGBEE for the family tree.  The full compliance record contains the detailed certification type.
+## "Name"
+* Company name is trimmed to the first word of the Company Name
+* Uppercase
+* No special characters
+* Basic Cluster (0x0000), ManufacturerName (0x004) 
+## Sku
+* Uppercase
+* No special characters
+* Basic Cluster (0x0000), ModelIdentifier (0x0005)
+## HwVer
+* 8 bits
+* Hex
+* Uppercase, including the 'X'
+* Basic Cluster (0x0000), HWVersion (0x0003)
+## FwVer
+* 32 bits
+* Hex
+* Uppercase, including the 'X'
+* OTA Upgrade (0x0019), CurrentFileVersion (0x0002) 
 
 
 A partial family string my omit ending portions of the family string, such as: ZNMH = *** TBD *** ZNM = *** TBD ***
