@@ -71,3 +71,53 @@ ZigBee.Valid("0x469a89bc4c962c6f686a8c8cd73b10489e3185cd")
 true
 ```
 
+## ReadFamily
+The ReadFamily function accepts Z, ZN, ZNM, ZNMH, ZNMHF JSON strings, and returns the number of sub family members can be found in the family tree.  The function also returns the FamilyIndex for the Family String passed into the function, and the ComplianceId.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| string | FamilyString | JSON string|
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | FamilyIndex | FamilyString Hash for the FamilyString submitted in the read |
+| bool | FamilyValid | true if the family string is valid |
+| uint | SubCount | Number of sub FamilyStrings which are associated with the current family string |
+| address | ComplianceId | ComplianceId |
+
+### Example
+```
+ZigBee.ReadFamily(ZNM)
+["0xdbd94b43698e1fd6f07e28a00e30c060ce94bcf3", true, 1, "0x0000000000000000000000000000000000000000"]
+```
+
+## ReadSubFamilyIndex
+This function reads the subFamily records for a given FamilyString.  The index to the list must be given.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| string | FamilyString | FamilyString|
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | SubFamilyIndex | Index for SubFamilyString |
+| string | FamilyString | FamilyString |
+| uint | SubCount | Number of sub FamilyStrings associated with the current FamilyString |
+| address | ComplianceId | ComplianceID when the SubFamilyString is fully specified|
+
+
+### Example
+```
+ZigBee.ReadSubFamilyIndex(ZNM,0)
+["0x3b576483633568dd9552e9a60d90ca138a22bc92", "{\"Cert\":\"ZIGBEE\",\"Name\":\"NORTEK,\",\"Sku\":\"F-ADT-WTR-1\",\"HwVer\":\"0X04\"}", "0x0000000000000000000000000000000000000000"]
+```
+
+
