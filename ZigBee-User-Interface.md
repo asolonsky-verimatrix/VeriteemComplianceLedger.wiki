@@ -44,7 +44,8 @@ The Read function provides compliance record for a ComplianceID.  See the overvi
 
 ### Example
 ```
-ZigBee.Read ()
+ZigBee.Read("0x469a89bc4c962c6f686a8c8cd73b10489e3185cd")
+["0xca2a2c28e971321d196fe1ff187afce136f0dc73", "0x469a89bc4c962c6f686a8c8cd73b10489e3185cd", "10/31/17", "{\"ApplicationTypeVersion\": \"1.2.1\", \"ApplicationType\": \"ZigBee Home Automation\", \"CertificateID\": \"ZIG17107ZHA25941-24\", \"CompliantPlatformType\": \"\", \"ProductLongDescription\": \"The device is a water-bug-style flood sensor that can detect the water/liquid leakage at the ground level and from about the sensor.\", \"TechnicalSubCategories\": [\"IAS Zone\"], \"ProductType\": \"End Product\", \"CurrentStatus\": \"Approved\", \"SKU\": \"F-ADT-WTR-1\", \"FunctionalSubCategories\": [\"Water Sensor\\nSecurity\"], \"ParentFunctionalCategories\": [\"Security\"], \"Company\": \"Nortek, Inc.\", \"ProductRevisionVersion\": \"2\", \"HardwareVersion\": \"4\", \"ProductLinkURL\": \"\", \"CertifiedDate\": \"10/31/17\", \"TechnicalCategory\": \"ZigBee Home Automation\", \"ProductName\": \"F-ADT-WTR-1\", \"ProductShortDescription\": \"Water bug (flood sensor)\", \"FirmwareVersion\": \"5\"}", true, "0x0000000000000000000000000000000000000000"]
 
 ```
 
@@ -56,7 +57,7 @@ This function will return the valid bit for the compliance record.  This functio
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| address | ComplianceModelId | Compliance ID, which is determined by the hash method described in the [FamilyTree section.](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Family-Tree)  |
+| address | ComplianceModelId | Compliance ID, which is the hash of ZNMHF  |
 
 ### Return Values
 
@@ -65,6 +66,8 @@ This function will return the valid bit for the compliance record.  This functio
 | bool | Valid | True if the compliance Admin has approved the record |
 
 ### Example
-`ZigBee.Valid("0x929f5eb7b99a73e6cfd1e249cd9396244054d60e",0);`
-`true`
+```
+ZigBee.Valid("0x469a89bc4c962c6f686a8c8cd73b10489e3185cd")
+true
+```
 
