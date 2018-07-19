@@ -40,7 +40,13 @@ ZNMHF = {"Cert":"ZIGBEE","Name":"COMPANY","Sku":"SKU#","HwVer":"0X01","FwVer":"0
 * OTA Upgrade (0x0019), CurrentFileVersion (0x0002) 
 
 
-A partial family string my omit ending portions of the family string, such as: ZNMH = *** TBD *** ZNM = *** TBD ***
+A partial family string my omit ending portions of the family string, such as: 
+```
+ZNMH = {"Cert":"ZIGBEE","Name":"COMPANY","Sku":"SKU#","HwVer":"0X01"}
+ZNM = {"Cert":"ZIGBEE","Name":"COMPANY","Sku":"SKU#"}
+ZN = {"Cert":"ZIGBEE","Name":"COMPANY"}
+Z = {"Cert":"ZIGBEE"}
+```
 
 Whenever a fully specified family string is passed to the Family Tree, then the Compliance Record shall be returned. However, a partial family string will return the sub-family links. A partial family string is useful when a user needs to determine if there are other certified firmware versions or hardware versions for a device trying to enter the network.
 
