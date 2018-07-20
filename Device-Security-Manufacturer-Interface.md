@@ -11,7 +11,7 @@
 [ReadMediatorList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediatorlist)<br>
 [ReadMediatorAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediatoradminlist)<br>
 [ReadMediationState](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediationstate)<br>
-[WriteMediatorAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediationadmin)<br>
+[WriteMediatorAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediatoradmin)<br>
 [ExitMediationState](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#exitmediationstate)<br>
 
 
