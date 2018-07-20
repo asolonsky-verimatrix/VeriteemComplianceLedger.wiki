@@ -18,6 +18,9 @@ Z = '{"Cert":"ZIGBEE"}'
 ## API List
 [Read](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User-Interface#read)<br>
 [Valid](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User-Interface#valid)<br>
+[ReadFamily](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User-Interface#readfamily)<br>
+[ReadSubFamilyIndex](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User-Interface#readsubfamilyindex)<br>
+[CalcComplianceID](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-User-Interface#calccomplianceid)<br>
 
 
 ***
