@@ -1,7 +1,5 @@
 # API List
 ## Model Security Information
-
-
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
 [Delete](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#delete)<br>
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
