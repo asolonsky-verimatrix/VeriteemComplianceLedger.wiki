@@ -1,17 +1,19 @@
 # API List
 ## Model Security Information
-[WriteAdmin](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#writeadmin)<br>
-[ReadAdminList](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
-[Write](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#write)<br>
-[Delete](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#delete)<br>
+
+
+[WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
+[ReadAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readadminlist)<br>
+[Write](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#write)<br>
+[Delete](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#delete)<br>
 
 ### Mediation
-[WriteMediator](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#writeadmin)<br>
-[ReadMediatorList](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
-[ReadMediatorAdminList](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
-[ReadMediationState](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
-[WriteMediatorAdmin](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
-[ExitMediationState](https://github.com/VerimatrixGen1/DeviceSecurity/wiki/Manufacturer-Interface#readadminlist)<br>
+[WriteMediator](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediator)<br>
+[ReadMediatorList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediatorlist)<br>
+[ReadMediatorAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediationadminlist)<br>
+[ReadMediationState](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readmediationstate)<br>
+[WriteMediatorAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediationadmin)<br>
+[ExitMediationState](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#exitmediationstate)<br>
 
 
 ***
