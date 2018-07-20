@@ -3,7 +3,6 @@
 [User Interface](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-User-Interface)<br>
 # Architecture Documents
 [Data Objects](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Data-Objects)<br>
-<br>
 [Tag List](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Tag-List)<br>
 <br>
 
