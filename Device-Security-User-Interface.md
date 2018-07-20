@@ -1,8 +1,6 @@
 # API List
-[Read](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
-[ReadCount](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#delete)<br>
-[ReadAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
-
+[Read](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-User-Interface#read)<br>
+[ReadCount](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-User-Interface#readcount)<br>
 ***
 # Read
 This function returns the security information for a specific version for a ModelID.
@@ -31,22 +29,22 @@ DeviceSecurity.Read(ModelId, Index)
 ```
 
 
-## ReadCount
+# ReadCount
 This function returns the total number of versions for a single device.
 
-### Input Parameters
+## Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
 | address | ModelId | ModelId for the model.|
 
-### Return Values
+## Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
 | uint | ReadCount | Number of firmware versions which the manufacturer has posted |
 
-### Example
+## Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
 DeviceSecurity.ReadCount(ModelId)
