@@ -3,9 +3,8 @@
 
 
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
-[ReadAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readadminlist)<br>
-[Write](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#write)<br>
 [Delete](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#delete)<br>
+[WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
 
 ### Mediation
 [WriteMediator](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediator)<br>
