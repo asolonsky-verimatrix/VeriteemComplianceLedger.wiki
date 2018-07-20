@@ -1,5 +1,5 @@
 # API List
-## Meta Data
+## Meta Data Managment
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Manufacturer-Interface#writeadmin)<br>
 [Delete](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Manufacturer-Interface#delete)<br>
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Manufacturer-Interface#writeadmin)<br>
@@ -16,7 +16,7 @@
 
 ***
 
-# Model Management
+# Meta Data Management
 ## Write
 This function write a new Tag and Data to the ModelID.
 
