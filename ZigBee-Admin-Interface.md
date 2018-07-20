@@ -1,7 +1,5 @@
 The ZigBeeDeviceCompliance contract includes one list of Administrators, Testers, and Mediators for the entire contract.  The following describes the Administer and Tester management functions, along with the submission of Test results by a tester, and then the validation of the test record by the administrator.
 
-The family tree data objects and APIs are described in the [Family Tree section.](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Family-Tree)
-
 ## API List
 ### [Administrator List Management](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Admin-Interface#administrator-list-management-1)
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Admin-Interface#writeadmin)<br>
@@ -216,3 +214,6 @@ This function is used to delete a compliance record.  Only the admin may call th
 ```
 ZigBee.Delete(ComplianceId)
 ```
+
+*** TBD ***
+Need to add FamilyTree admin functions
