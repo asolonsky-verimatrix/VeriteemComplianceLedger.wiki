@@ -14,13 +14,9 @@
 
 # Contract Overview
 
-The ModelInfo contract is the top-level contract for the [Veriteem Compliance Ledger](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki).  It is expected that at least one compliance contract shall reference the specific device model in the ModelInfo contract.  The [DeviceSecurity contract](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security) contract also shall point back to the device model.
+It is expected that a device query starts with a physical interface, and thus will enter through a protocol compliance contract, such as the [Zigbee contract](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/src/veriteemcomplianceledger/scripts/ZigBeeCompliance.sol).  The compliance organization will convert a device generated ComplianceID to a ModelID.  The ModelID shall be used to reference manufacturer supplied data in the [ModelInfo](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/src/veriteemcomplianceledger/scripts/ModelInfo.sol), [Device Security](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/src/veriteemcomplianceledger/scripts/DeviceSecurity.sol), and [Meta Data](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/blob/master/src/veriteemcomplianceledger/scripts/MetaData.sol) contracts.  Further, the ModelID may be used to check compliance with other compliance organizations for devices which meet multiple compliance standards.
 
 This data row is indexed by the Model Identifier (a random and unique identifier).  Each Model record shall contain a JSON blob for the manufacturer, the manufacturer's ID, and a list of components contained in the device.  The components are stored in the same contract as standalone devices.
 
 There are three primary interfaces to the DeviceInfo contract: Manufacturer, Mediator, and Ecosystem Operator.  The Manufacturer is the primary owner of the data and administrative rights to the model record, while the Ecosystem Operator shall have read access to all fields.  The mediator shall be described in the Mediation section below.
-
-This contract shall be launch in a parallel subdirectory to the ComplianceBlockchain (TBD) repository and expects the miner to be running in the ComplianceBlockchain folder.
-
-Included in this repository is the Solidity Contract, and scripts to compile and launch the contract.  There are also regression test scripts used to validate the operation of the contract.  These scripts may be executed from a Linux prompt with the AutoRun.py, or executed from a Geth command prompt.
 
