@@ -8,3 +8,4 @@
 [Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/MetaData-Use-Case-Examples)<br>
 
 # Contract Overview
+The Meta Data contract allows a manufacturer of a ModelID to write meta data regarding a device, which could be used to display instructions to an end customer.  Configuration information may also be included.  The meta data is stored as a list for each ModelID.
