@@ -32,9 +32,11 @@ In order to delete a device, all components must be deleted (DeleteComponent), a
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var JsonData = '{"Mfg":"MfgA","Model":"ModelB","HwVer":"Hw1","FwVer":"Fw2"}';`<br>
-`var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`ModelInfo.Write(ModelId, JsonData, {from:ContractOwner,gas:470000});`<br>
+```
+var JsonData = '{"Mfg":"MfgA","Model":"ModelB","HwVer":"Hw1","FwVer":"Fw2"}'
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+ModelInfo.Write(ModelId, JsonData, {from:ContractOwner,gas:470000})
+```
 
 
 ## WriteComponent
@@ -54,9 +56,11 @@ This function adds a component to a ModelId. Only those listed in the AdminList 
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`ModelInfo.WriteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
+```
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc"
+ModelInfo.WriteComponent(ModelId, Component, {from:AdminA,gas:470000})
+```
 
 ## DeleteComponent
 This function deletes a component to a ModelId. Only those listed in the AdminList are allowed to perform this operation, which is controlled with the WriteAdmin function as described in the Administration management APIs.
@@ -75,9 +79,11 @@ This function deletes a component to a ModelId. Only those listed in the AdminLi
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`ModelInfo.DeleteComponent(ModelId, Component, {from:AdminA,gas:470000});`<br>
+```
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+var Component = "0x1bbe4a661fdcb10ccc698ff484549555513684dc"
+ModelInfo.DeleteComponent(ModelId, Component, {from:AdminA,gas:470000})
+```
 
 # Administrator Management
 ## WriteAdmin
@@ -101,10 +107,12 @@ Currently, the maximum number of administrators per ModelId is 5.
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`var Index = 0;`<br>
-`var AdminId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`ModelInfo.WriteAdmin(ModelId, Index, AdminId, {AdminId,gas:470000});`<br>
+```
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+var Index = 0
+var AdminId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc"
+ModelInfo.WriteAdmin(ModelId, Index, AdminId, {AdminId,gas:470000})
+```
 
 ## ReadAdminList
 This function returns the entire AdminList.
@@ -124,8 +132,10 @@ Currently, the maximum number of administrators per ModelId is 5.
 | address[] | AdminId | True if the operation was successful |
 
 ### Example
-`var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`ModelInfo.ReadAdminList(ModelId, {AdminId,gas:470000});`<br>
-`0x2ce23c3c4692079c1eba9ffce2b7175fa43d106e,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000`<br>
+```
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+ModelInfo.ReadAdminList(ModelId, {AdminId,gas:470000})
+0x2ce23c3c4692079c1eba9ffce2b7175fa43d106e,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000,0x0000000000000000000000000000000000000000
+```
 
 
