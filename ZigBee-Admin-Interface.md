@@ -36,8 +36,10 @@ This function inserts an AdminID into the Admin list.  The submitter must alread
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var NewAdminId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`ZigBee.Write(1, NewAdminId, {Admin1,gas:470000});`<br>
+```
+var NewAdminId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+ZigBee.Write(1, NewAdminId, {Admin1,gas:470000});
+```
 
 
 ## ReadAdminList
@@ -56,8 +58,9 @@ This function returns the complete admin list.  The function is publicly accessi
 | address[5] | ReturnList | AdminList Array |
 
 ### Example
-`ZigBee.ReadAdminList();`<br>
-
+```
+ZigBee.ReadAdminList();
+```
 
 # Tester List Management
 ## WriteTester
@@ -79,10 +82,12 @@ Currently, the maximum number of testers is 5.
 | bool | Status | True if the operation was successful |
 
 ### Example
-`var TesterId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";`<br>
-`var Index = 0;`<br>
-`var AdminId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc";`<br>
-`ZigBee.WriteTester(Index, TesterId, {AdminId,gas:470000});`<br>
+```
+var TesterId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
+var Index = 0
+var AdminId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc"
+ZigBee.WriteTester(Index, TesterId, {AdminId,gas:470000})
+```
 
 ## ReadTesterList
 This function returns the entire TesterList.
@@ -102,7 +107,9 @@ Currently, the maximum number of administrators per ModelId is 5.
 | address[] | TesterId | TesterId Array |
 
 ### Example
-`ZigBee.ReadTesterList();`<br>
+```
+ZigBee.ReadTesterList()
+```
 
 # Compliance Record Management
 ## ModelListCount
@@ -121,8 +128,9 @@ This function returns the total number of Models in the compliance contract.  Th
 | uint | Count | Total number of compliance records |
 
 ### Example
-`ZigBee.ModelListCount();`<br>
-
+```
+ZigBee.ModelListCount()
+```
 
 ## ReadModelList
 This function returns the ComplainceAddress for a model in the compliance contract.This function may be used to for exporting data to a new contract.
@@ -140,9 +148,10 @@ This function returns the ComplainceAddress for a model in the compliance contra
 | address | ComplianceId | ComplianceID stored at the ModelList Index |
 
 ### Example
-`var Index = 0;`<br>
-`ZigBee.ReadModelList(Index);`<br>
-
+```
+var Index = 0
+ZigBee.ReadModelList(Index)
+```
 
 ## WriteValid
 This function is used to write the valid flag for a compliance record.  Only a user in the Admin list may call this function.  A valid record may be invalidated by call this function with the valid parameter set to false,
@@ -161,8 +170,9 @@ This function is used to write the valid flag for a compliance record.  Only a u
 | bool | Status | True if the operation was successful |
 
 ### Example
-`ZigBee.WriteValid(ComplianceId, true);`<br>
-
+```
+ZigBee.WriteValid(ComplianceId, true)
+```
 
 ## Write
 This function is used to write a compliance record, or modify a compliance record.  The normal sequence of events would be for the tester to call this function, while the Admin only needs to call the WriteValid API.  If the admin calls this function, the valid flag will automatically be set to true.
@@ -183,8 +193,9 @@ This function is used to write a compliance record, or modify a compliance recor
 | bool | Status | True if the operation was successful |
 
 ### Example
-`ZigBee.Write(ComplianceId, ModelId, ExpirationDate, ComplianceData);`<br>
-
+```
+ZigBee.Write(ComplianceId, ModelId, ExpirationDate, ComplianceData)
+```
 
 ## Delete
 This function is used to delete a compliance record.  Only the admin may call this function.
@@ -202,5 +213,6 @@ This function is used to delete a compliance record.  Only the admin may call th
 | bool | Status | True if the operation was successful |
 
 ### Example
-`ZigBee.Delete(ComplianceId);`<br>
-
+```
+ZigBee.Delete(ComplianceId)
+```
