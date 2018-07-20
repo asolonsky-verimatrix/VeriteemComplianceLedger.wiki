@@ -3,6 +3,7 @@
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
 [Delete](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#delete)<br>
 [WriteAdmin](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writeadmin)<br>
+[ReadAdminList](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#readadminlist)<br>
 
 ### Mediation
 [WriteMediator](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/Device-Security-Manufacturer-Interface#writemediator)<br>
@@ -91,6 +92,28 @@ This function assigns an Admin to the device security record for the ModelID.  T
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";
 DeviceSecurity.WriteAdmin(ModelId, 1, AdminB, {from:AdminA,gas:470000});
 ```
+
+## ReadAdminList
+This function returns the current list of Administrators.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | ModelId | ModelId for the model.|
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | AdminList | List of administrators |
+
+### Example
+```
+var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";
+DeviceSecurity.ReadAdminList(ModelId, {from:AdminA,gas:470000});
+```
+
 
 # Mediation Management
 ## WriteMediator
