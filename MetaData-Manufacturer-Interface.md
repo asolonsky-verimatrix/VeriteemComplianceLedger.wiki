@@ -60,7 +60,7 @@ This function deletes the last MetaData Tag/Data for the modelID.  If an interme
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
-DeviceSecurity.Delete(ModelId, {from:AdminA,gas:470000});
+MetaData.Delete(ModelId, {from:AdminA,gas:470000});
 ```
 
 ## WriteAdmin
@@ -83,7 +83,7 @@ This function assigns an Admin to the device security record for the ModelID.  T
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";
-DeviceSecurity.WriteAdmin(ModelId, 1, AdminB, {from:AdminA,gas:470000});
+MetaData.WriteAdmin(ModelId, 1, AdminB, {from:AdminA,gas:470000});
 ```
 
 ## ReadAdminList
@@ -104,7 +104,7 @@ This function returns the current list of Administrators.
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507";
-DeviceSecurity.ReadAdminList(ModelId, {from:AdminA,gas:470000});
+MetaData.ReadAdminList(ModelId, {from:AdminA,gas:470000});
 ```
 
 
@@ -131,7 +131,7 @@ This function writes a mediator to the ModelID record.  There may be up to 5 med
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
 var Index = 0;
 var MediatorId = "0x1bbe4a661fdcb10ccc698ff484549555513684dc"
-DeviceSecurty.WriteMediator(ModelId, Index, MediatorId, {AdminId,gas:470000});
+MetaData.WriteMediator(ModelId, Index, MediatorId, {AdminId,gas:470000});
 ```
 
 ## ReadMediatorList
@@ -152,7 +152,7 @@ This function returns the entire Mediator List.
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
-DeviceSecurity.ReadMediatorList(ModelId, {AdminId,gas:470000})
+MetaData.ReadMediatorList(ModelId, {AdminId,gas:470000})
 ```
 
 ## ReadMediatorAdminList
@@ -173,7 +173,7 @@ This function returns the entire list of Administrators which each Mediator has 
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
-DeviceSecurity.ReadMediatorAdminList(ModelId, {AdminId,gas:470000})
+MetaData.ReadMediatorAdminList(ModelId, {AdminId,gas:470000})
 ```
 
 ## ReadMediationState
@@ -202,7 +202,7 @@ The mediation states are as follows:
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
-DeviceSecurity.ReadMediationState(ModelId, {AdminId,gas:470000})
+MetaData.ReadMediationState(ModelId, {AdminId,gas:470000})
 ```
 
 ## WriteMediatorAdmin
@@ -227,7 +227,7 @@ A mediator shall use this function to write a new administrator.
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
 var Index = 1
 var NewAdmin = "0xbd4d579e0819c4ab3d1b6d59b8429218fc92111"
-DeviceSecurity.WriteMediatorAdmin(ModelId, Index, NewAdmin, {AdminId,gas:470000})
+MetaData.WriteMediatorAdmin(ModelId, Index, NewAdmin, {AdminId,gas:470000})
 ```
 
 ## ExitMediationState
@@ -248,7 +248,7 @@ Once a new admin has been added, based on the agreement of the mediators, the ne
 ### Example
 ```
 var ModelId = "0xbd4d579e0819c4ab3d1b6d59b8429218fc923507"
-DeviceSecurity.ExitMediationState(ModelId, {AdminId,gas:470000})
+MetaData.ExitMediationState(ModelId, {AdminId,gas:470000})
 ```
 
 
