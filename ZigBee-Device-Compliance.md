@@ -10,7 +10,6 @@
 [Compliance Data Objects](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Compliance-Data-Objects)<br>
 [Family Tree](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Family-Tree)<br>
 [Mediation](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Mediation)<br>
-[Use Case Examples](https://github.com/VerimatrixGen1/VeriteemComplianceLedger/wiki/ZigBee-Use-Case-Examples)<br>
 
 # Overview
 The ZigBee Device Compliance contract maintains two tables: Family Tree, and Compliance Records. The Family Tree is passed a family string, and returns sub-family links or a compliance ID. A fully specified family string shall have the following format:<br>
